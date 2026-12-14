@@ -17,9 +17,9 @@ export interface FlowData {
 const MOBILE_HEIGHTS: Record<string, number> = {
   [TYPE.INTRO]: 460,
   [TYPE.CV]: 130,
-  [TYPE.BUILD_LOG]: 2270,
+  [TYPE.BUILD_LOG]: 3260,
   [TYPE.WORK]: 660,
-  [TYPE.SKILLS]: 800,
+  [TYPE.SKILLS]: 950,
   [TYPE.CONTACT]: 560,
 };
 

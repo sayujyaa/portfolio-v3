@@ -98,52 +98,56 @@ export interface BuildLogEntry {
 /** Newest first: the latest chapter sits at the top of the card. */
 export const BUILD_LOG: readonly BuildLogEntry[] = [
   {
-    ID: "specc",
-    PERIOD: "Mar 2026 — Nov 2026",
-    TITLE: "Specc AS",
-    CONTEXT: "Norway · Freelance, remote",
-    ROLES: [
-      { TITLE: "Frontend & System Design Engineer", PERIOD: "Freelance" },
-    ],
+    ID: "zen-g-labs",
+    PERIOD: "Jun 2026 — Present",
+    TITLE: "Zen G Labs",
+    CONTEXT: "Nepal",
+    ROLES: [{ TITLE: "Senior Frontend Developer", PERIOD: "Jun 2026 — Present" }],
     SUMMARY:
-      "I freelanced on Specc's integration platform and owned most of the frontend. With AI assistants handling much of the typing, my time went into engineering: brainstorming, architecture and design.",
+      "I own the frontend architecture across our products. The job is everything a user never sees but always feels: how fast a page arrives, whether it works with a keyboard, whether search engines can find it, and whether a border sits exactly where it should.",
     POINTS: [
-      "Built the platform's flow-based UI with React Flow, TypeScript and TanStack Start",
-      "Designed the system of versioned DSL components and built the version handling",
-      "Explored what a DSL is good for and how it can drive a whole system",
-      "Moved into system design: how to structure the platform and how it scales",
+      "Own the frontend architecture: rendering strategy (SSR and SSG with Next.js and TanStack Start), routing, state management and component boundaries",
+      "Deliver interactive, node-based products with React Flow and Zustand that present complex information in a way that sets each product apart",
+      "Cut bundle size and latency with code splitting, tree shaking, lazy loading and dependency audits, measured against Core Web Vitals",
+      "Raise accessibility towards WCAG 2.1 AA: semantic HTML, ARIA where needed, focus management and full keyboard navigation",
+      "Make pages SEO friendly with server rendering, meta and Open Graph tags, structured data and sitemaps",
+      "Set frontend standards for the team through code review, from spacing and border placement to complete user flows",
     ],
-    STACK: ["TypeScript", "TanStack Start", "React Flow", "DSL design"],
+    STACK: ["React", "TypeScript", "Next.js", "React Flow", "Zustand", "Core Web Vitals"],
   },
   {
     ID: "resimator",
-    PERIOD: "Dec 2025 — Apr 2026",
+    PERIOD: "Dec 2024 — May 2026",
     TITLE: "Resimator OY",
     CONTEXT: "Nepal",
-    ROLES: [
-      { TITLE: "Junior Full Stack Developer", PERIOD: "Feb — Apr 2026" },
-      { TITLE: "Full Stack Intern", PERIOD: "Dec 2025 — Jan 2026" },
-    ],
+    ROLES: [{ TITLE: "Frontend Developer", PERIOD: "Dec 2024 — May 2026" }],
     SUMMARY:
-      "My first engineering team. I learned how production software is built across the frontend and the backend.",
+      "Where I learned how a frontend holds together at scale: connecting it to many services, keeping its state predictable and shaping its architecture.",
     POINTS: [
-      "Joined as an intern: fixed bugs, shipped small features and got to know the codebase through code review with senior engineers",
-      "Promoted to junior after two months and built scalable websites across the stack",
-      "Designed and built scalable REST APIs and wrote the documentation the team used to integrate with them",
+      "Integrated third-party APIs and internal REST services into React and TypeScript apps, with typed API clients and consistent loading, error and retry handling",
+      "Managed application state with Zustand and React Context, keeping global, feature and server state apart",
+      "Designed the frontend system that handles the platform's domain-specific language (DSL), turning DSL definitions into working interface components",
+      "Shaped the frontend architecture with feature-based modules and shared hooks, and tracked down production bugs with DevTools and network profiling",
     ],
-    STACK: ["React", "TypeScript", "Node.js", "REST APIs"],
+    STACK: ["React", "TypeScript", "Zustand", "REST APIs", "DSL"],
   },
   {
-    ID: "client-builds",
-    PERIOD: "2025 — 2026",
-    TITLE: "Started by building",
-    CONTEXT: "Freelance · Client projects",
-    SUMMARY:
-      "I got into this because I loved building things. My first real users were local businesses.",
-    POINTS: [
-      "Ganesh Hemp: contributed to a team-built e-commerce platform on TanStack Start and Supabase, so Ganesh Adi can sell the brand's products online.",
-      "Indigo Gallery Kathmandu: a MERN + TypeScript platform where the gallery shows, discusses and sells its paintings. I built it and handed it over to them.",
+    ID: "beeaver-tech",
+    PERIOD: "Sep 2023 — Nov 2024",
+    TITLE: "Beeaver Tech",
+    CONTEXT: "Nepal",
+    ROLES: [
+      { TITLE: "Junior Frontend Developer", PERIOD: "Dec 2023 — Nov 2024" },
+      { TITLE: "Frontend Intern", PERIOD: "Sep — Nov 2023" },
     ],
-    PROJECT_REFS: ["project-ganesh-hemp", "project-indigo"],
+    SUMMARY:
+      "Where it started. I spent most of my days writing code, and learned to build components once and use them everywhere.",
+    POINTS: [
+      "Built reusable React components such as forms, modals, tables and navigation, shared across the company's web apps",
+      "Turned designs into responsive, mobile-first interfaces with JavaScript, React and Tailwind CSS",
+      "Learned performance work in practice: React.memo, useMemo, useCallback, React.lazy with Suspense and image optimisation",
+      "Promoted from intern to junior frontend developer after three months",
+    ],
+    STACK: ["JavaScript", "React", "Tailwind CSS"],
   },
 ];

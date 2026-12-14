@@ -16,7 +16,7 @@ export const BuildLogNode = memo(function BuildLogNode() {
     <Sheet
       index="03"
       label="Build log"
-      meta="2026 — 2025"
+      meta="2026 — 2023"
       className="w-80 md:w-[36rem]"
     >
       <HiddenHandle type="target" position={Position.Top} />
@@ -25,7 +25,7 @@ export const BuildLogNode = memo(function BuildLogNode() {
 
       <div className="px-6 pt-7 pb-2 md:px-9 md:pt-9">
         <h2 className="text-3xl font-semibold tracking-tight md:text-4xl">
-          From first client to system design.
+          From reusable components to frontend architecture.
         </h2>
       </div>
 

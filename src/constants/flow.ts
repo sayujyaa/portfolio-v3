@@ -32,13 +32,13 @@ export const INITIAL_NODES: Node[] = [
   {
     id: "skills-1",
     type: NODE_TYPES.SKILLS,
-    position: { x: 300, y: 2620 },
+    position: { x: 300, y: 3080 },
     data: {},
   },
   {
     id: "contact-1",
     type: NODE_TYPES.CONTACT,
-    position: { x: -60, y: 3360 },
+    position: { x: -60, y: 3880 },
     data: {},
   },
 ];

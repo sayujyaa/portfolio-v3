@@ -2,33 +2,34 @@ export const SKILLS = [
   {
     TITLE: "Frontend",
     LIST: [
+      "JavaScript (ES6+)",
+      "TypeScript",
       "React",
       "Next.js",
       "TanStack Start",
-      "TypeScript",
       "React Flow",
-      "Tailwind CSS",
-      "Motion",
+      "HTML5",
+      "CSS3",
     ],
   },
   {
-    TITLE: "Backend",
-    LIST: ["Node.js", "Express", "REST APIs", "Supabase"],
+    TITLE: "State & data",
+    LIST: ["Zustand", "React Context", "REST APIs", "Third-party APIs"],
   },
   {
-    TITLE: "Data",
-    LIST: ["PostgreSQL", "MongoDB", "MySQL"],
+    TITLE: "Styling",
+    LIST: ["Tailwind CSS", "Motion", "Responsive & mobile-first"],
+  },
+  {
+    TITLE: "Quality",
+    LIST: ["Core Web Vitals", "Bundle optimisation", "WCAG accessibility", "SEO"],
   },
   {
     TITLE: "Architecture",
-    LIST: ["System design", "DSL design", "Versioning", "API documentation"],
-  },
-  {
-    TITLE: "AI tools",
-    LIST: ["Claude", "Codex"],
+    LIST: ["Frontend architecture", "Component systems", "SSR & SSG", "DSL-driven UI"],
   },
   {
     TITLE: "Tooling",
-    LIST: ["Git", "GitHub"],
+    LIST: ["Git", "GitHub", "Chrome DevTools", "Lighthouse", "Claude", "Codex"],
   },
 ] as const;
